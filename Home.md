@@ -14,25 +14,25 @@ The user interface is entirely in German and we have alot of dummy date still pr
 owner, company adress etc.
 
 ### Landing page
-![Landing page](https://imgur.com/djwzVcX.PNG)
+![Landing page](https://imgur.com/djwzVcX.png)
 
 ### Create offer
-![Create offer](https://imgur.com/Ul5DB9g.PNG)
+![Create offer](https://imgur.com/Ul5DB9g.png)
 As of now we only support offers, not requests.
 
 ### Search offer
-![Search offer](https://imgur.com/KafbXgc.PNG)
+![Search offer](https://imgur.com/KafbXgc.png)
 You enter the query at the landing page, which will redirect you to this site. It'll show you every entry that matches your
 query.
 
 ### Profile
-![Profile](https://imgur.com/loupBRE.PNG)
+![Profile](https://imgur.com/loupBRE.png)
 Neither linking your PayPal nor uploading a new profile picture works right now.
 
 ### Deals
-![Deals](https://imgur.com/KafbXgc.PNG)
+![Deals](https://imgur.com/KafbXgc.png)
 
 ### Carpool
-![Carpool](https://imgur.com/nujFiCk.PNG)
+![Carpool](https://imgur.com/nujFiCk.png)
 
 We managed to add persistency to the main version of MyCargonaut (the heroku version does not contain this). Any accounts created and especially offers added, will remain after shutting down the host server. 
