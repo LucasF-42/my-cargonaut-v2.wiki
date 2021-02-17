@@ -14,26 +14,25 @@ The user interface is entirely in German and we have alot of dummy date still pr
 owner, company adress etc.
 
 ### Landing page
-![Landing page](mockups/readme/landing.PNG)
+![Landing page](https://imgur.com/djwzVcX.PNG)
 
 ### Create offer
-![Create offer](./mockups/readme/create.PNG)
+![Create offer](https://imgur.com/Ul5DB9g.PNG)
 As of now we only support offers, not requests.
 
 ### Search offer
-![Search offer](./mockups/readme/Search.PNG)
+![Search offer](https://imgur.com/KafbXgc.PNG)
 You enter the query at the landing page, which will redirect you to this site. It'll show you every entry that matches your
 query.
 
-### Profile w/ dummy data
-![Profile](./mockups/readme/profile.PNG)
-Neither linking your Paypal nor uploading a new profile picture works right now. Those buttons are mere clickers.
+### Profile
+![Profile](https://imgur.com/loupBRE.PNG)
+Neither linking your PayPal nor uploading a new profile picture works right now.
 
 ### Deals
-![Deals](./mockups/readme/deals.PNG)
+![Deals](https://imgur.com/KafbXgc.PNG)
 
 ### Carpool
-![Carpool](./mockups/readme/cars.PNG)
+![Carpool](https://imgur.com/nujFiCk.PNG)
 
-We managed to add persistency to MyCargonaut. Any accounts created, cars included to the car pools and especially 
-entries added, will remain after shutting down the host server. 
+We managed to add persistency to the main version of MyCargonaut (the heroku version does not contain this). Any accounts created and especially offers added, will remain after shutting down the host server. 
