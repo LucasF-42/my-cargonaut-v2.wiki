@@ -7,21 +7,21 @@ We were using the following technologies:
 
 Backend
 * JavaScript (ES6)
-* Java (openjdk15)
-* Javalin (3.13)
+* [Java (openjdk15)](https://github.com/ojdkbuild/ojdkbuild)
+* [Javalin (3.13)](https://github.com/tipsy/javalin)
 
 Frontend
 * HTML5
-* Bootstrap (5.0.0)
+* [Bootstrap (5.0.0)](https://github.com/twbs/bootstrap)
 * CSS3
-* JTE
+* [JTE](https://github.com/casid/jte)
 
 Testing
-* JUnit5
-* npm (7.5.2)
-* mockito
+* [JUnit5](https://github.com/junit-team/junit5/)
+* [npm (7.5.2)](https://github.com/npm/npm)
+* [Mockito](https://github.com/mockito/mockito)
 
 CI/CD
-* TravisCI
-* HoundCI
-* SonarCload
+* [TravisCI](https://travis-ci.org/)
+* [HoundCI](https://houndci.com/)
+* [SonarCload](https://www.sonarcloud.io/)
