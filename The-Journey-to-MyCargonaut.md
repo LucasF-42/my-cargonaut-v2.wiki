@@ -45,4 +45,4 @@ The team presented their 'product' well and the customer was satisfied with what
 ### Clean-Up
 In the following weeks, [@LucasF-42](https://github.com/LucasF-42) & [@Wengrzinek](https://github.com/Wengrzinek) curated this and the other projects of this class. [@LucasF-42](https://github.com/LucasF-42) spends several days on porting MyCargonaut onto [Heroku](https://kms-mycargonaut.herokuapp.com/), whose results can be found on [this](https://github.com/LucasF-42/my-cargonaut-v2/tree/herokuDeploy) branch. [@Wengrzinek](https://github.com/Wengrzinek) worked on the main documentation (Wiki, README.md, et cetera.) and continued to be the project lead and keeping the scope on target.
 
-Furthermore, new CI/CL tools were added to the repository (Mockito, Sonarcloud) and test coverage was expanded by both [@LucasF-42](https://github.com/LucasF-42) as well as [@Wengrzinek](https://github.com/Wengrzinek).
+Furthermore, new CI/CL tools were added to the repository (Mockito, Sonarcloud) and test coverage was expanded by both [@LucasF-42](https://github.com/LucasF-42) as well as [@Wengrzinek](https://github.com/Wengrzinek), even though it stayed far below expectations.
