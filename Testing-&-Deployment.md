@@ -8,6 +8,14 @@ Our testing was admittedly not as thorough it could have been. Yet we covered al
 
 From Unit-Tests via JUnit5, from Integration tests with Unirest from E2E and UI tests with Selenium and WebDriverManager.
 
+Test classes can be found in [app/src/test/java/my_cargonaut](https://github.com/LucasF-42/my-cargonaut-v2/tree/master/app/src/test/java/my_cargonaut).  
+
+Unit-Tests are organized in the same structure as the `main`-package where a single test class is used for testing its corresponding class in `main`, the class names are essentially the same as well, with testing classes having a simple "Test" appended to their name.  
+
+Functional/Integration-Tests can be found in [FunctionalTest.java](https://github.com/LucasF-42/my-cargonaut-v2/blob/master/app/src/test/java/my_cargonaut/FunctionalTest.java) and are blackbox tests, testing the running server for expected responses on a given request.
+
+E2E-Tests can be found in [EndToEndTest.java](https://github.com/LucasF-42/my-cargonaut-v2/blob/master/app/src/test/java/my_cargonaut/EndToEndTest.java). They use a headless browser to test interactions and use cases a user would have while using MyCargonaut.
+
 Our strategy was to be able to show that we have understood all types of testing and could have increased the coverage if we had just more time for thorough testing.
 
 ## CI/CD
