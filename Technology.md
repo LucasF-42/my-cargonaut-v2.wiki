@@ -18,10 +18,13 @@ Frontend
 
 Testing
 * [JUnit5](https://github.com/junit-team/junit5/)
+* [Hamcrest](https://github.com/hamcrest/JavaHamcrest)
 * [npm (7.5.2)](https://github.com/npm/npm)
 * [Mockito](https://github.com/mockito/mockito)
+* [Unirest](http://kong.github.io/unirest-java/)
+* [Selenium](https://github.com/SeleniumHQ/selenium)
+* [WebDriverManager](https://github.com/bonigarcia/webdrivermanager)
 
 CI/CD
 * [TravisCI](https://travis-ci.org/)
-* [HoundCI](https://houndci.com/)
 * [SonarCload](https://www.sonarcloud.io/)
