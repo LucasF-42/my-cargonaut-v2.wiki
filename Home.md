@@ -35,4 +35,4 @@ Neither linking your PayPal nor uploading a new profile picture works right now.
 ### Carpool
 ![Carpool](https://imgur.com/nujFiCk.png)
 
-We managed to add persistency to the main version of MyCargonaut (the heroku version does not contain this). Any accounts created and especially offers added, will remain after shutting down the host server. 
+We managed to add some sort persistency to the main version of MyCargonaut via Java serialisation (the heroku version does not contain this). Any accounts created and especially offers added, will remain after shutting down the host server. While database integration was on our minds and would have been a huge success, it was not meant to be. In the end we decided to go with serialisation, mainly in so we'd have an easier time setting up a state of our application for showcasing.
